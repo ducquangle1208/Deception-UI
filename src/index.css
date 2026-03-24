@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  --bg-dark: #0f1115;
+  --bg-panel: #1a1d24;
+  --primary: #9e2a2b;     /* Blood red */
+  --primary-hover: #7b191a;
+  --text-main: #e0e0e0;
+  --text-muted: #8b92a5;
+  --accent: #d4a373;      /* Old paper/badge gold */
+  --highlight: #3a0ca3;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Cinzel', serif;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Base Buttons */
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 4px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  padding: 10px 20px;
+  transition: all 0.2s ease-in-out;
+}
+
+.primary-btn {
+  background-color: var(--primary);
+  color: white;
+  width: 100%;
+}
+
+.primary-btn:hover {
+  background-color: var(--primary-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(158, 42, 43, 0.4);
+}
+
+.secondary-btn {
+  background-color: transparent;
+  border: 1px solid var(--primary);
+  color: var(--primary);
+  width: 100%;
+}
+
+.secondary-btn:hover {
+  background-color: var(--primary);
+  color: white;
+}
+
+/* Custom classes for Lobby and GameBoard will follow or be in separate css */
+.lobby-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: radial-gradient(circle at center, #1a1d24 0%, #0f1115 100%);
+}
+
+.lobby-panel {
+  background: var(--bg-panel);
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  text-align: center;
+  max-width: 400px;
+  width: 100%;
+  border-top: 4px solid var(--primary);
+}
+
+.lobby-panel h1 {
+  font-size: 2rem;
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+.lobby-panel .subtitle {
+  color: var(--text-muted);
+  margin-bottom: 30px;
+  font-size: 0.9rem;
+}
+
+.lobby-panel .actions {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.divider {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  margin: 10px 0;
+  position: relative;
+}
+
+.join-form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 4px;
+  border: 1px solid #333;
+  background: #111;
+  color: white;
+}
+
+.join-form input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
